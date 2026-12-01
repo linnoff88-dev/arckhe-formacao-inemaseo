@@ -156,9 +156,9 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "IndexNow: documentação (inglês)", "href": "https://www.indexnow.org/", "icone": "megafone"},
-        {"t": "avisar_buscadores.sh no GitHub", "href": "https://github.com/inematds/inemaseo-metodo/blob/main/tools/avisar_buscadores.sh", "icone": "terminal"},
+        {"t": "avisar_buscadores.sh no GitHub", "href": "https://github.com/linnoff88-dev/arckhe-inemaseo-metodo/blob/main/tools/avisar_buscadores.sh", "icone": "terminal"},
         {"t": "Área inemaSEO no Eventos", "href": "https://eventos.inema.pro/inemaseo/", "icone": "camadas"},
-        {"t": "Próximo: inemaSEO 2 · Conteúdo", "href": "https://inematds.github.io/formacao-inemaseo-conteudo-v72/", "icone": "seta"}
+        {"t": "Próximo: inemaSEO 2 · Conteúdo", "href": "https://linnoff88-dev.github.io/arckhe-formacao-inemaseo-conteudo-v72/", "icone": "seta"}
       ]
     }
   ]

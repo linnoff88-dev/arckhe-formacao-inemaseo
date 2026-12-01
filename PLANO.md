@@ -50,7 +50,7 @@ Somas à mão: melhor caminho direto 2+2+2+2 = 8; pelo desvio 1+1+2+2+2 = 8 (nã
 - Vídeo só no curso 1 (EN/ES tocam o áudio PT; pendente motor aceitar `mp4_en`/`vtt_en`).
 
 ## Resultado do piloto (19/10/2026)
-- Publicado: https://inematds.github.io/formacao-inemaseo-fundacao-v72/ (+ `en/`, `es/`), todos 200.
+- Publicado: https://linnoff88-dev.github.io/arckhe-formacao-inemaseo-fundacao-v72/ (+ `en/`, `es/`), todos 200.
 - Portão: `validar.py` OK em PT/EN/ES (único link falho: curso 2, ainda não publicado); `conferir-tela.cjs` 27 páginas × 2 larguras OK, simconversa percorrida (máx. 8).
 - Imagens: 10/10 pelo Codex na 1ª tentativa (script sequencial em segundo plano enquanto o conteúdo era escrito); nenhuma reserva flux.
 - Motor 7.5.6: `validar.py` acusava "sobra TODO" em links para `METODO.md`; agora só palavra inteira.

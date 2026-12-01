@@ -136,8 +136,8 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "Guia do Google: otimização para recursos de IA (inglês)", "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide", "icone": "lupa"},
-        {"t": "Método inemaSEO: guia de uso", "href": "https://inematds.github.io/inemaseo-metodo/guia/", "icone": "lista"},
-        {"t": "Página do vídeo inemaSEO na prática", "href": "https://inematds.github.io/inemaseo-pratica/videos/", "icone": "video"},
+        {"t": "Método inemaSEO: guia de uso", "href": "https://linnoff88-dev.github.io/arckhe-inemaseo-metodo/guia/", "icone": "lista"},
+        {"t": "Página do vídeo inemaSEO na prática", "href": "https://linnoff88-dev.github.io/arckhe-inemaseo-pratica/videos/", "icone": "video"},
         {"t": "Área inemaSEO no Eventos", "href": "https://eventos.inema.pro/inemaseo/", "icone": "camadas"}
       ]
     }

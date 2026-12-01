@@ -117,7 +117,7 @@
       "links": [
         {"t": "Google: bloquear indexação com noindex (inglês)", "href": "https://developers.google.com/search/docs/crawling-indexing/block-indexing", "icone": "lupa"},
         {"t": "Google: políticas de spam, conteúdo em escala (inglês)", "href": "https://developers.google.com/search/docs/essentials/spam-policies", "icone": "escudo"},
-        {"t": "Checklist de publicação do inemaSEO", "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/CHECKLIST.md", "icone": "check"}
+        {"t": "Checklist de publicação do inemaSEO", "href": "https://github.com/linnoff88-dev/arckhe-inemaseo-metodo/blob/main/docs/CHECKLIST.md", "icone": "check"}
       ]
     }
   ]
